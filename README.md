@@ -1,3 +1,5 @@
+>Learning never exhausts the mind.
+
 ## My Skill Set  
 <table><tr><td valign="top" width="33%">
 
@@ -22,3 +24,8 @@
 </td></tr></table>
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=SaidIsakov&theme=radical)
+
+
+# ITMO Student
+*I am studying software engineering.*
+
