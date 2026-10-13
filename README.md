@@ -20,3 +20,5 @@
 </div>
 
 </td></tr></table>
+
+![GitHub Streak](https://streak-stats.demolab.com?user=SaidIsakov&theme=radical)
