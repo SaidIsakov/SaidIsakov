@@ -1,4 +1,8 @@
->Learning never exhausts the mind.
+<div align="center">
+  <blockquote>
+    Learning never exhausts the mind.
+  </blockquote>
+
 
 ## My Skill Set  
 <table><tr><td valign="top" width="33%">
@@ -28,4 +32,4 @@
 
 # ITMO Student
 *I am studying software engineering.*
-
+</div>
