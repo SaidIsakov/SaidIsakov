@@ -1,35 +1,55 @@
-<div align="center">
-  <blockquote>
-    Learning never exhausts the mind.
-  </blockquote>
+<p align="center">
+  <img src="./banner.png" height="300" alt="banner" width="500" />
+</p>
 
+<p align="center">
+  <strong>SaidIsakov</strong> · Backend Development<br/>
+  ITMO University (Software Engineering), Saint Petersburg
+</p>
 
-## My Skill Set  
-<table><tr><td valign="top" width="33%">
+<p align="center">
+  <a href="https://github.com/SaidIsakov"><img src="https://img.shields.io/badge/-GitHub%20%40SaidIsakov-130F26?style=flat-square&labelColor=8B5CF6&logo=github&logoColor=FFFFFF" alt="GitHub @SaidIsakov" /></a>
+</p>
 
-### Backend  
-<div align="center">  
-<a href="https://www.python.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="50" /></a>  
-<a href="https://www.djangoproject.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/django-original.svg" alt="Django" height="50" /></a>  
-<a href="https://www.postgresql.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/postgresql-original-wordmark.svg" alt="PostgreSQL" height="50" /></a>
-<a href="https://fastapi.tiangolo.com/" target="_blank"><img style="margin: 10px" src="https://cdn.simpleicons.org/fastapi" alt="FastAPI" height="50" /></a>
-<a href="https://docs.celeryq.dev/" target="_blank"><img style="margin: 10px" src="https://cdn.simpleicons.org/celery/000000/ffffff" alt="Celery" height="50" /></a>
-<a href="https://www.rabbitmq.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/rabbitmq-icon.svg" alt="RabbitMQ" height="50" /></a>
-</div>
+<p align="center">
+  <em>Learning never exhausts the mind.</em>
+</p>
 
-</td><td valign="top" width="33%">
+---
 
-### DevOps & Tools  
-<div align="center">  
-<a href="https://www.docker.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/docker-original-wordmark.svg" alt="Docker" height="50" /></a>  
-<a href="https://redis.io/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/redis-original-wordmark.svg" alt="Redis" height="50" /></a>  
-</div>
+## Telemetry & Contribution Activity
 
-</td></tr></table>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=SaidIsakov&show_icons=true&hide_border=false&border_color=3B237A&border_radius=12&bg_color=130F26&title_color=00F0FF&icon_color=FF2A85&text_color=E2D9F3&ring_color=8B5CF6&include_all_commits=true" alt="GitHub Stats" height="175" />
+  &nbsp;
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SaidIsakov&layout=compact&langs_count=6&hide_border=false&border_color=3B237A&border_radius=12&bg_color=130F26&title_color=FF2A85&text_color=E2D9F3" alt="Top Languages" height="175" />
+</p>
 
-![GitHub Streak](https://streak-stats.demolab.com?user=SaidIsakov&theme=radical)
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=SaidIsakov&hide_border=false&border=3B237A&border_radius=12&background=130F26&stroke=8B5CF6&ring=00F0FF&fire=FF2A85&currStreakNum=FBBF24&sideNums=E2D9F3&currStreakLabel=00F0FF&sideLabels=C4B5FD&dates=9CA3AF" alt="GitHub Contribution Streak" height="175" />
+</p>
 
+---
 
-# ITMO Student
-*I am studying software engineering.*
-</div>
+## Tech Stack
+
+<table>
+  <tr>
+    <td><strong>Languages</strong></td>
+    <td><img src="https://img.shields.io/badge/-Python-130F26?style=flat-square&labelColor=00F0FF&logo=python&logoColor=0D0B1A" alt="Python" /></td>
+  </tr>
+  <tr>
+    <td><strong>Backend</strong></td>
+    <td><img src="https://img.shields.io/badge/-Django-130F26?style=flat-square&labelColor=8B5CF6&logo=django&logoColor=FFFFFF" alt="Django" /> <img src="https://img.shields.io/badge/-FastAPI-130F26?style=flat-square&labelColor=8B5CF6&logo=fastapi&logoColor=FFFFFF" alt="FastAPI" /> <img src="https://img.shields.io/badge/-Celery-130F26?style=flat-square&labelColor=8B5CF6&logo=celery&logoColor=FFFFFF" alt="Celery" /></td>
+  </tr>
+  <tr>
+    <td><strong>Data &amp; Messaging</strong></td>
+    <td><img src="https://img.shields.io/badge/-PostgreSQL-130F26?style=flat-square&labelColor=FF2A85&logo=postgresql&logoColor=FFFFFF" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/-RabbitMQ-130F26?style=flat-square&labelColor=FF2A85&logo=rabbitmq&logoColor=FFFFFF" alt="RabbitMQ" /> <img src="https://img.shields.io/badge/-Redis-130F26?style=flat-square&labelColor=FF2A85&logo=redis&logoColor=FFFFFF" alt="Redis" /></td>
+  </tr>
+  <tr>
+    <td><strong>Infra &amp; Tools</strong></td>
+    <td><img src="https://img.shields.io/badge/-Docker-130F26?style=flat-square&labelColor=FF6B35&logo=docker&logoColor=0D0B1A" alt="Docker" /></td>
+  </tr>
+</table>
+
+---
